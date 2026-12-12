@@ -9,3 +9,4 @@ Verified signing on rebased PR b007bda9.
 Verified dynamic key rotation on rebased PR b007bda9.
 Check private signing after preview storage recovery.
 Verify personal chat SSH signing.
+Verify personal chat toolbar signing.
